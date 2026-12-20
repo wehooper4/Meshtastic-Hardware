@@ -1,4 +1,6 @@
-Filter Board Placeholder
+This is the legacy ceramic bandpass filter, a few sheets of them are still available with surge arrestors built in at a heavy discount. New development has moved to the Floodwave System LLC for updated versions.
+
+[Floodwave System page for gen2 filters](https://github.com/Floodwave-Systems/MeshHardware/tree/main/Bandpass_Filters)
 
 
 ## License
